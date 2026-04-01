@@ -1,4 +1,4 @@
-/bin
-/obj
-TestFiles
-*.user
+[Bb]in/
+[Oo]bj/
+TestFiles/
+.DS_Store
