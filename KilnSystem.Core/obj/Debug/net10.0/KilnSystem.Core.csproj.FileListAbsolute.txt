@@ -1,0 +1,11 @@
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/bin/Debug/net10.0/KilnSystem.Core.deps.json
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/bin/Debug/net10.0/KilnSystem.Core.dll
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/bin/Debug/net10.0/KilnSystem.Core.pdb
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/KilnSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/KilnSystem.Core.AssemblyInfoInputs.cache
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/KilnSystem.Core.AssemblyInfo.cs
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/KilnSystem.Core.csproj.CoreCompileInputs.cache
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/KilnSystem.Core.dll
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/refint/KilnSystem.Core.dll
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/KilnSystem.Core.pdb
+/Users/willembasson/Documents/KilnSystem/KilnSystem.Core/obj/Debug/net10.0/ref/KilnSystem.Core.dll
