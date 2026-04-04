@@ -14,7 +14,7 @@ public interface IKiln
 
     public void SetKilnSchedule(Queue<ScheduleStep> schedule);
     public KilnDataPoint CreateKilnDataPoint(DateTime time);
-    public void Start();
-    // public KilnDataPoint CreateKilnDataPoint(string serialNumber, double temp, KilnStatus status, DateTime timeStamp);
+    public Task StartAsync();
+    public void OnDataPointGenerated(KilnDataPoint data);
 
 }

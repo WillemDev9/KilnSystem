@@ -17,9 +17,9 @@ public class Program
 
         List<IKiln> kilnList = new List<IKiln>
         {
-            new SimulatedKilnInstant("Billy"),
-            new SimulatedKilnInstant("Sally"),
-            new SimulatedKilnInstant("Voldemort"),
+            new SimulatedKilnTimed("Billy"),
+            new SimulatedKilnTimed("Sally"),
+            new SimulatedKilnTimed("Voldemort"),
         };
 
         _scheduleProvider = new TestScheduleProvider(kilnList);
@@ -34,7 +34,7 @@ public class Program
     }
     private void Run()
     {
-        _kilnManager.LaunchManager();
+        _kilnManager.StartKilnManager();
 
     }
  

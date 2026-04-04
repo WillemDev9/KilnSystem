@@ -24,10 +24,10 @@ public class SimulatedKilnInstant : IKiln
     {
         _currentSchedule = schedule;
     }
-    public void Start()
+    public Task StartAsync()
     {
         DateTime simulatedTime = DateTime.Now;
-        double resolution = 5.0;
+        double timeStepInMinutes = 5.0;
 
         
         while(_currentSchedule.Count > 0)
@@ -40,13 +40,13 @@ public class SimulatedKilnInstant : IKiln
                 Console.WriteLine("Rate of change = 0. No temperature reduction can be recorded");
             }
 
-            double tempChange = currentScheduleStep.RatePerHour / 60 * resolution;
+            double tempChange = currentScheduleStep.RatePerHour / 60 * timeStepInMinutes;
 
             bool stepIsComplete = false;
 
             while(!stepIsComplete)
             {
-                simulatedTime = simulatedTime.AddMinutes(resolution);
+                simulatedTime = simulatedTime.AddMinutes(timeStepInMinutes);
                 
                 switch(CurrentSchedulePhase)
                 {
@@ -87,9 +87,11 @@ public class SimulatedKilnInstant : IKiln
         }
 
         CurrentSchedulePhase = SchedulePhase.Complete;
+
+        return Task.CompletedTask;
     }
 
-    protected virtual void OnDataPointGenerated(KilnDataPoint data)
+    public void OnDataPointGenerated(KilnDataPoint data)
     {
         DataPointGenerated?.Invoke(data);
     }

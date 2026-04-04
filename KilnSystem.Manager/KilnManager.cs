@@ -16,7 +16,7 @@ public class KilnManager
         _kilnList = kilnList;
     }
 
-    public void LaunchManager()
+    public void StartKilnManager()
     {
         
         foreach (var kiln in _kilnList)
@@ -29,14 +29,14 @@ public class KilnManager
         _scheduleProvider.Launch();
     }
 
-    private void SetKilnSchedule(string SerialNumber, Queue<ScheduleStep> scheduleStepList)
+    private async void SetKilnSchedule(string SerialNumber, Queue<ScheduleStep> scheduleStepList)
     {
         foreach (var kiln in _kilnList)
         {
             if(kiln.SerialNumber == SerialNumber)
             {
                 kiln.SetKilnSchedule(scheduleStepList);
-                kiln.Start();
+                _ = kiln.StartAsync();
                 return;
             }
         }
