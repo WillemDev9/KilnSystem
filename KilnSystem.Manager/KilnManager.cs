@@ -35,6 +35,7 @@ public class KilnManager
         {
             if(kiln.SerialNumber == SerialNumber)
             {
+                _dataLogger.StartSession(SerialNumber);
                 kiln.SetKilnSchedule(scheduleStepList);
                 _ = kiln.StartAsync();
                 return;
